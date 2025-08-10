@@ -1,0 +1,13 @@
+import random
+
+longitud = int(input("Ingresa la longitud de tu contaseña: "))
+
+caracteres = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123566789!@#$%&*()"
+
+password = ""
+
+for i in range(longitud):
+    password += random.choice(caracteres)
+
+#print("Tu contraseña generada es: ", password)
+print(f"Tu contraseña eneradda es: ", {password})
